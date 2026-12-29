@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 310" width="1200" height="310" role="img" aria-label="Gabriel Camacho — Ingeniería de Sistemas, Desarrollo Full-Stack, Datos y Ciberseguridad">
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="1198" height="308" rx="16" ry="16"/>
+    </clipPath>
+
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1120"/>
+      <stop offset="55%" stop-color="#0F172A"/>
+      <stop offset="100%" stop-color="#111C33"/>
+    </linearGradient>
+
+    <radialGradient id="glow-cyan" cx="18%" cy="18%" r="48%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
+      <stop offset="60%" stop-color="#0EA5E9" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="glow-indigo" cx="88%" cy="85%" r="50%">
+      <stop offset="0%" stop-color="#6366F1" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#4F46E5" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0B1120" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="accent-bar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+
+    <linearGradient id="code-bg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0D1526" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#090F1C" stop-opacity="0.98"/>
+    </linearGradient>
+
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#94A3B8" fill-opacity="0.14"/>
+    </pattern>
+
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      .pulse-dot { animation: pulse 2.4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Main clipped canvas -->
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="1200" height="310" fill="url(#bg-grad)"/>
+    <rect x="0" y="0" width="1200" height="310" fill="url(#dot-grid)"/>
+    <rect x="0" y="0" width="1200" height="310" fill="url(#glow-cyan)"/>
+    <rect x="0" y="0" width="1200" height="310" fill="url(#glow-indigo)"/>
+
+    <!-- Top hairline accent bar -->
+    <rect x="0" y="0" width="1200" height="3" fill="url(#accent-bar)"/>
+
+    <!-- Decorative subtle vertical divider -->
+    <line x1="690" y1="36" x2="690" y2="274" stroke="#334155" stroke-opacity="0.45" stroke-width="1"/>
+
+    <!-- Top-left handle breadcrumb -->
+    <rect x="48" y="34" width="206" height="28" rx="14" fill="#1E293B" fill-opacity="0.75" stroke="#334155" stroke-width="1"/>
+    <circle cx="65" cy="48" r="3.5" fill="#38BDF8"/>
+    <text x="77" y="52.5" class="mono" font-size="12.5" fill="#CBD5E1" font-weight="500">~/gabrielcamacho19</text>
+
+    <!-- Status badge -->
+    <rect x="266" y="34" width="234" height="28" rx="14" fill="#064E3B" fill-opacity="0.4" stroke="#10B981" stroke-opacity="0.45" stroke-width="1"/>
+    <circle cx="283" cy="48" r="4" fill="#34D399" class="pulse-dot"/>
+    <text x="295" y="52.5" class="sans" font-size="12" fill="#A7F3D0" font-weight="600">Abierto a prácticas y proyectos</text>
+
+    <!-- Main Identity -->
+    <text x="48" y="130" class="sans" font-size="48" font-weight="800" fill="#F8FAFC" letter-spacing="-1.2">Gabriel Camacho</text>
+
+    <text x="48" y="166" class="sans" font-size="18.5" font-weight="500" fill="#CBD5E1">
+      Desarrollo Full-Stack · Ingeniería de Sistemas · Datos &amp; Ciberseguridad
+    </text>
+
+    <text x="48" y="198" class="mono" font-size="13.5" fill="#7DD3FC" font-weight="500">
+      Pontificia Universidad Javeriana  ·  Bogotá D.C., Colombia
+    </text>
+
+    <!-- Domain Focus Pills -->
+    <g transform="translate(48, 228)">
+      <rect x="0" y="0" width="132" height="32" rx="8" fill="#1E293B" fill-opacity="0.85" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1"/>
+      <text x="66" y="20.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E0F2FE">Full-Stack Web</text>
+
+      <rect x="144" y="0" width="136" height="32" rx="8" fill="#1E293B" fill-opacity="0.85" stroke="#818CF8" stroke-opacity="0.35" stroke-width="1"/>
+      <text x="212" y="20.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#E0E7FF">Backend &amp; APIs</text>
+
+      <rect x="292" y="0" width="114" height="32" rx="8" fill="#1E293B" fill-opacity="0.85" stroke="#F59E0B" stroke-opacity="0.35" stroke-width="1"/>
+      <text x="349" y="20.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#FEF3C7">Datos &amp; ML</text>
+
+      <rect x="418" y="0" width="138" height="32" rx="8" fill="#1E293B" fill-opacity="0.85" stroke="#34D399" stroke-opacity="0.35" stroke-width="1"/>
+      <text x="487" y="20.5" text-anchor="middle" class="sans" font-size="12.5" font-weight="600" fill="#D1FAE5">Ciberseguridad</text>
+    </g>
+
+    <!-- Right-side architectural code card -->
+    <g transform="translate(722, 36)">
+      <rect x="0" y="0" width="430" height="238" rx="12" fill="url(#code-bg)" stroke="#334155" stroke-width="1"/>
+      <!-- Window header -->
+      <path d="M 1 12 Q 1 1 12 1 L 418 1 Q 429 1 429 12 L 429 34 L 1 34 Z" fill="#162033"/>
+      <line x1="0" y1="34" x2="430" y2="34" stroke="#1E293B" stroke-width="1"/>
+      <circle cx="18" cy="17.5" r="4.5" fill="#F87171" fill-opacity="0.85"/>
+      <circle cx="34" cy="17.5" r="4.5" fill="#FBBF24" fill-opacity="0.85"/>
+      <circle cx="50" cy="17.5" r="4.5" fill="#34D399" fill-opacity="0.85"/>
+      <text x="412" y="21.5" text-anchor="end" class="mono" font-size="11.5" fill="#94A3B8">profile.config.ts</text>
+
+      <!-- Code lines -->
+      <g class="mono" font-size="12.5">
+        <text x="20" y="62" fill="#475569">01</text>
+        <text x="48" y="62"><tspan fill="#C084FC">export const</tspan><tspan fill="#E2E8F0"> dev = {</tspan></text>
+
+        <text x="20" y="88" fill="#475569">02</text>
+        <text x="64" y="88"><tspan fill="#7DD3FC">carrera</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#86EFAC">"Ing. de Sistemas · PUJ"</tspan><tspan fill="#94A3B8">,</tspan></text>
+
+        <text x="20" y="114" fill="#475569">03</text>
+        <text x="64" y="114"><tspan fill="#7DD3FC">core</tspan><tspan fill="#94A3B8">: [</tspan><tspan fill="#FCD34D">"TS"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#FCD34D">"React"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#FCD34D">"Python"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#FCD34D">"Java"</tspan><tspan fill="#94A3B8">],</tspan></text>
+
+        <text x="20" y="140" fill="#475569">04</text>
+        <text x="64" y="140"><tspan fill="#7DD3FC">backend</tspan><tspan fill="#94A3B8">: [</tspan><tspan fill="#FCD34D">"Node"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#FCD34D">"FastAPI"</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#FCD34D">"SQL"</tspan><tspan fill="#94A3B8">],</tspan></text>
+
+        <text x="20" y="166" fill="#475569">05</text>
+        <text x="64" y="166"><tspan fill="#7DD3FC">enfoque</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#86EFAC">"Web · Datos · Seguridad"</tspan><tspan fill="#94A3B8">,</tspan></text>
+
+        <text x="20" y="192" fill="#475569">06</text>
+        <text x="64" y="192"><tspan fill="#7DD3FC">deploy</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#38BDF8">true</tspan><tspan fill="#94A3B8"> // Docker · CI/CD</tspan></text>
+
+        <text x="20" y="218" fill="#475569">07</text>
+        <text x="48" y="218" fill="#E2E8F0">};</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="1" y="1" width="1198" height="308" rx="16" ry="16" fill="none" stroke="#334155" stroke-opacity="0.7" stroke-width="1.2"/>
+</svg>

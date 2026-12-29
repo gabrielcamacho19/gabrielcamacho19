@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="Cierre del perfil de Gabriel Camacho">
+  <defs>
+    <linearGradient id="line-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="25%" stop-color="#38BDF8" stop-opacity="0.7"/>
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.9"/>
+      <stop offset="75%" stop-color="#34D399" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    </style>
+  </defs>
+  <rect x="0" y="12" width="1200" height="1.5" fill="url(#line-grad)"/>
+  <text x="600" y="46" text-anchor="middle" class="mono" font-size="13" fill="#94A3B8">
+    Bogotá, Colombia  ·  Construyendo software claro, accesible y seguro  ·  @gabrielcamacho19
+  </text>
+</svg>
